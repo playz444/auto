@@ -1,17 +1,17 @@
 {
-  "name": "NEXUS PLAYZ Online Loader",
-  "version": "1.0.0",
-  "targetProcess": "HD-Player.exe",
-  "killProcesses": [
-    "HD-Adb.exe"
-  ],
-  "payloads": [
-    {
-      "name": "runtime.dll",
-      "urlPath": "payloads/runtime.dll",
-      "sha256": "74373E2BAC4FD9390DA10DC70D995648A08C9CA1A4FF179EBD6CC6C8E5F53E28",
-      "destination": "user_temp",
-      "inject": true
-    }
-  ]
+    "payloads":  [
+                     {
+                         "urlPath":  "payloads/runtime.dll",
+                         "sha256":  "CB19D75AC786540C2787A5C542988312223FE9DDC9F7BED7F01BCE084F953D93",
+                         "name":  "runtime.dll",
+                         "destination":  "user_temp",
+                         "inject":  true
+                     }
+                 ],
+    "targetProcess":  "HD-Player.exe",
+    "name":  "NEXUS PLAYZ Online Loader",
+    "version":  "1.0.0",
+    "killProcesses":  [
+                          "HD-Adb.exe"
+                      ]
 }
