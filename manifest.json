@@ -2,7 +2,7 @@
     "payloads":  [
                      {
                          "urlPath":  "payloads/runtime.dll",
-                         "sha256":  "7ABBECE532606E200A5DF350B182FBA3103C7580FA6F49EA94D3C847D900D7CE",
+                         "sha256":  "BB1E62789FFD976CF111E4E3AE40EB9C5A16ED1E7A9F6E759A948657EC766BFC",
                          "name":  "runtime.dll",
                          "destination":  "user_temp",
                          "inject":  true
